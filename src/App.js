@@ -1,10 +1,10 @@
 import './App.css';
-import HomePage from './Pages/HomePage.js';
+import Registration from './Pages/Registration.js';
 
 function App() {
   return (
     <div className="App">
-      <HomePage />
+      <Registration />
     </div>
   );
 }
